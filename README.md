@@ -4,7 +4,7 @@
 <p align="center">
   Systems Engineering student at <b>Universidad Nacional de Colombia</b> · Development Intern at <b>Accenture</b> (Bancolombia & Nequi).
   <br/>
-  Building reliable infrastructure with <b>Terraform</b> and <b>AWS</b>, and automating workflows with <b>AI agents</b>.
+  Building reliable infrastructure with <b>Terraform</b> and <b>AWS</b>, delivering it with <b>Kubernetes</b> and <b>GitOps</b>, and automating the rest with <b>AI agents</b>.
 </p>
 
 <p align="center">
@@ -20,7 +20,8 @@
 - 🏦 Currently building microfrontends and **Terraform-based AWS infrastructure** for Bancolombia and Nequi at Accenture.
 - 🤖 Designing **AI automation agents** (n8n + Claude API + Pinecone RAG) to streamline developer workflows.
 - 🎓 Wrapping up my BSc in Systems Engineering at Universidad Nacional de Colombia (Facultad de Minas, Medellín).
-- 🌱 Currently deepening my skills in **Kubernetes**, **GitOps**, and **cloud observability**.
+- ☸️ Built a **GitOps platform** where ArgoCD reconciles the whole cluster from Git — and upgrades itself the same way, no `helm upgrade` by hand.
+- 🌱 Next up: **cloud observability** (Prometheus · Grafana · Loki) on that same platform.
 - 🌎 Based in Medellín, Colombia · Open to remote DevOps / Cloud Engineering opportunities.
 
 ---
@@ -34,6 +35,14 @@
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/>
+</p>
+
+**Kubernetes & GitOps**
+<p>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat&logo=argo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white"/>
+  <img src="https://img.shields.io/badge/cert--manager-326CE5?style=flat&logo=letsencrypt&logoColor=white"/>
 </p>
 
 **CI/CD & DevOps**
@@ -74,7 +83,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | 🧩 [terraform-aws-modules](https://github.com/dgh09/terraform-aws-modules) | Reusable, production-style Terraform modules for AWS (VPC, ECS, IAM, RDS) with CI validation. | Terraform · AWS · GitHub Actions |
-| ☸️ *coming soon* — eks-gitops-platform | Full EKS cluster provisioned with Terraform, GitOps delivery via ArgoCD, Helm-packaged apps. | EKS · Helm · ArgoCD |
+| ☸️ [eks-gitops-platform](https://github.com/dgh09/eks-gitops-platform) | A Kubernetes platform where Git is the only way in — ArgoCD manages every component *and itself*: it applied its own 2.x → 3.x major upgrade straight from a merged PR. Ingress, cert-manager PKI and workloads follow the same path. Runs locally on `kind`; the EKS path is written in Terraform and CI-validated. Decisions live in ADRs, including the ones that turned out wrong. | Kubernetes · ArgoCD · Helm · Terraform |
 | 🤖 *coming soon* — n8n-devops-agents | AI agents for DevOps chores: Terraform PR reviewer, CloudWatch alert summarizer, runbook RAG. | n8n · Claude API · Pinecone |
 | 📈 *coming soon* — observability-stack | Prometheus + Grafana + Loki stack on Kubernetes with real dashboards & alerts. | Prometheus · Grafana · Loki |
 
